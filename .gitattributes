@@ -1,0 +1,8 @@
+# Normaliza fim de linha. Sem isto, um clone no Windows com core.autocrlf=true
+# converte os .sh para CRLF e o container quebra com "bad interpreter: /bin/sh^M".
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.psm1 text eol=lf

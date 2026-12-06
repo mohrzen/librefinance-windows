@@ -1,0 +1,7 @@
+# artefatos locais do instalador
+certs/
+logs/
+*.log
+*.vhdx
+*.msi
+*.tar.gz
